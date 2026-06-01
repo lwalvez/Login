@@ -1,0 +1,60 @@
+@media (max-width: 768px) {
+  body {
+    overflow-x: hidden;
+  }
+
+  .sidebar {
+    position: fixed;
+    width: 72px;
+    min-width: 72px;
+    z-index: 9999;
+  }
+
+  .brand-text,
+  .sidebar-footer,
+  .nav span:not(.icon),
+  .pomodoro-widget,
+  .sidebar-clock {
+    display: none !important;
+  }
+
+  .main {
+    margin-left: 72px;
+    padding: 14px;
+  }
+
+  .page-header,
+  .summary-grid,
+  .dash-grid,
+  .info-grid,
+  .project-grid,
+  .dc-grid {
+    grid-template-columns: 1fr !important;
+    flex-direction: column;
+  }
+
+  .cortex-chat {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  .cortex-input {
+    width: calc(100% - 20px) !important;
+    left: 10px;
+    right: 10px;
+  }
+
+  .cortex-greeting {
+    font-size: 20px;
+    text-align: center;
+  }
+
+  table {
+    font-size: 12px;
+  }
+
+  .modal {
+    width: calc(100vw - 24px) !important;
+    max-width: calc(100vw - 24px) !important;
+  }
+}

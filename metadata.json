@@ -1,0 +1,139 @@
+{
+  "title": "CORTEX — Premium Dashboard",
+  "url": "https://cortex-ok.vercel.app/",
+  "domain": "cortex-ok.vercel.app",
+  "folderName": "cortex-ok.vercel.app",
+  "charset": "UTF-8",
+  "extractedAt": "2026-05-30T06:18:43.542Z",
+  "counts": {
+    "css": 2,
+    "js": 28,
+    "images": 0,
+    "downloaded": 30,
+    "failed": 0
+  },
+  "assets": [
+    {
+      "url": "https://cortex-ok.vercel.app/assets/css/main.css?v=1779842068",
+      "path": "css/main.css"
+    },
+    {
+      "url": "https://cortex-ok.vercel.app/assets/css/mobile.css?v=1",
+      "path": "css/mobile.css"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js",
+      "path": "js/chart.umd.min.js"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js",
+      "path": "js/html2canvas.min.js"
+    },
+    {
+      "url": "https://cortex-ok.vercel.app/assets/js/core/state.js?v=1779842068",
+      "path": "js/state.js"
+    },
+    {
+      "url": "https://cortex-ok.vercel.app/assets/js/core/utils.js?v=1779842068",
+      "path": "js/utils.js"
+    },
+    {
+      "url": "https://cortex-ok.vercel.app/assets/js/core/file-sync.js?v=1779842068",
+      "path": "js/file-sync.js"
+    },
+    {
+      "url": "https://cortex-ok.vercel.app/assets/js/ui/router.js?v=1779842068",
+      "path": "js/router.js"
+    },
+    {
+      "url": "https://cortex-ok.vercel.app/assets/js/features/dashboard.js?v=1779842068",
+      "path": "js/dashboard.js"
+    },
+    {
+      "url": "https://cortex-ok.vercel.app/assets/js/features/bills.js?v=1779842068",
+      "path": "js/bills.js"
+    },
+    {
+      "url": "https://cortex-ok.vercel.app/assets/js/features/dyncards.js?v=1779842068",
+      "path": "js/dyncards.js"
+    },
+    {
+      "url": "https://cortex-ok.vercel.app/assets/js/features/clock.js?v=1779842068",
+      "path": "js/clock.js"
+    },
+    {
+      "url": "https://cortex-ok.vercel.app/assets/js/features/calendar.js?v=1779842068",
+      "path": "js/calendar.js"
+    },
+    {
+      "url": "https://cortex-ok.vercel.app/assets/js/features/kanban.js?v=1779842068",
+      "path": "js/kanban.js"
+    },
+    {
+      "url": "https://cortex-ok.vercel.app/assets/js/features/projects.js?v=1779842068",
+      "path": "js/projects.js"
+    },
+    {
+      "url": "https://cortex-ok.vercel.app/assets/js/features/triggers.js?v=1779842068",
+      "path": "js/triggers.js"
+    },
+    {
+      "url": "https://cortex-ok.vercel.app/assets/js/features/notes.js?v=1779842068",
+      "path": "js/notes.js"
+    },
+    {
+      "url": "https://cortex-ok.vercel.app/assets/js/features/vault.js?v=1779842068",
+      "path": "js/vault.js"
+    },
+    {
+      "url": "https://cortex-ok.vercel.app/assets/js/features/graph.js?v=1779842068",
+      "path": "js/graph.js"
+    },
+    {
+      "url": "https://cortex-ok.vercel.app/assets/js/features/workouts.js?v=1779842068",
+      "path": "js/workouts.js"
+    },
+    {
+      "url": "https://cortex-ok.vercel.app/assets/js/features/habits.js?v=1779842068",
+      "path": "js/habits.js"
+    },
+    {
+      "url": "https://cortex-ok.vercel.app/assets/js/features/bad-habits.js?v=1779842068",
+      "path": "js/bad-habits.js"
+    },
+    {
+      "url": "https://cortex-ok.vercel.app/assets/js/features/info.js?v=1779842068",
+      "path": "js/info.js"
+    },
+    {
+      "url": "https://cortex-ok.vercel.app/assets/js/features/trackers.js?v=1779842068",
+      "path": "js/trackers.js"
+    },
+    {
+      "url": "https://cortex-ok.vercel.app/assets/js/features/settings.js?v=1779842068",
+      "path": "js/settings.js"
+    },
+    {
+      "url": "https://cortex-ok.vercel.app/assets/js/features/pomodoro.js?v=1779842068",
+      "path": "js/pomodoro.js"
+    },
+    {
+      "url": "https://cortex-ok.vercel.app/assets/js/features/cortex.js?v=1779842068",
+      "path": "js/cortex.js"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2",
+      "path": "js/supabase-js_2.js"
+    },
+    {
+      "url": "https://cortex-ok.vercel.app/assets/js/auth-supabase.js",
+      "path": "js/auth-supabase.js"
+    },
+    {
+      "url": "https://cortex-ok.vercel.app/assets/js/main.js?v=1779842068",
+      "path": "js/main.js"
+    }
+  ],
+  "failures": [],
+  "generator": "Site Code Saver v1.0.0"
+}
